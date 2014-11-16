@@ -1,0 +1,14 @@
+QGISTesterA wiki
+================
+
+Make testing on various platforms easy and reliable!
+
+Currently this plugin is **experimental**, and supports only **Japanese** language.
+
+Test results
+------------ 
+**Windows (Standalone 64bit)**
+* [2.6 Dufour](https://dl.dropboxusercontent.com/u/21526091/qgis-test/win/4_Brighton.html)
+* [2.4 Dufour](https://dl.dropboxusercontent.com/u/21526091/qgis-test/win/3_Chugiak.html)
+* [2.2 Valmiera](https://dl.dropboxusercontent.com/u/21526091/qgis-test/win/2_Valmiera.html)
+* [2.0 Dufour](https://dl.dropboxusercontent.com/u/21526091/qgis-test/win/1_Dufour.html)
