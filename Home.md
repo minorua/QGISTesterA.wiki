@@ -7,6 +7,9 @@ Currently this plugin is **experimental**, and supports only **Japanese** langua
 
 Test results
 ------------ 
+**Windows (OSGeo4W64)**
+* [qgis-dev](https://dl.dropboxusercontent.com/u/21526091/qgis-test/win/OSGeo4W64_dev.html)
+
 **Windows (Standalone 64bit)**
 * [2.6 Brighton](https://dl.dropboxusercontent.com/u/21526091/qgis-test/win/4_Brighton.html)
 * [2.4 Chugiak](https://dl.dropboxusercontent.com/u/21526091/qgis-test/win/3_Chugiak.html)
