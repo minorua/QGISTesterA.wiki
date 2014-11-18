@@ -15,3 +15,6 @@ Test results
 * [2.4 Chugiak](https://dl.dropboxusercontent.com/u/21526091/qgis-test/win/3_Chugiak.html)
 * [2.2 Valmiera](https://dl.dropboxusercontent.com/u/21526091/qgis-test/win/2_Valmiera.html)
 * [2.0 Dufour](https://dl.dropboxusercontent.com/u/21526091/qgis-test/win/1_Dufour.html)
+
+**Ubuntu 14.04 (Trusty Tahr)**
+* [debian-nightly](https://dl.dropboxusercontent.com/u/21526091/qgis-test/ubuntu14.04/debian-nightly.html)
