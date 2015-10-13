@@ -12,7 +12,7 @@ Test results
 * [qgis-dev](https://dl.dropboxusercontent.com/u/21526091/qgis-test/win/OSGeo4W64_dev.html)
 
 **Windows (Standalone 64bit)**
-* [2.6.1 Brighton)](https://dl.dropboxusercontent.com/u/21526091/qgis-test/win/4_Brighton.html)  
+* [2.6.1 Brighton](https://dl.dropboxusercontent.com/u/21526091/qgis-test/win/4_Brighton.html)  
 * [2.4 Chugiak](https://dl.dropboxusercontent.com/u/21526091/qgis-test/win/3_Chugiak.html)
 * [2.2 Valmiera](https://dl.dropboxusercontent.com/u/21526091/qgis-test/win/2_Valmiera.html)
 * [2.0 Dufour](https://dl.dropboxusercontent.com/u/21526091/qgis-test/win/1_Dufour.html)
